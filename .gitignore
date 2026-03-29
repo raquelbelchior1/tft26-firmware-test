@@ -1,6 +1,36 @@
-# Build artifacts
+# =========================
+# Build folders
+# =========================
 build/
+out/
+bin/
+obj/
 
+# =========================
+# CMake
+# =========================
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# =========================
+# Visual Studio
+# =========================
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vcxproj.user
+
+# =========================
 # macOS
+# =========================
 .DS_Store
 **/.DS_Store
+
+# =========================
+# Logs
+# =========================
+*.log
